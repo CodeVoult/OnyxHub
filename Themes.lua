@@ -11,7 +11,7 @@ local UserInputService = game:GetService("UserInputService")
 -- ═══════════════════════════════════════════════════════════
 -- 👇 SOLO CAMBIA ESTA LÍNEA
 -- Opciones: "purple" | "negro" | "halloween"
-local DEFAULT_THEME = "halloween"
+local DEFAULT_THEME = "purple"
 -- ═══════════════════════════════════════════════════════════
 
 getgenv().OnyxTheme = getgenv().OnyxTheme or DEFAULT_THEME
